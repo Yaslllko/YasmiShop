@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="YasmiShop — одежда, косметика, аксессуары и товары для дома.">
+<title>YasmiShop — красиво каждый день</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline">Маленькие радости — каждый день <span>✦</span> Добро пожаловать в YasmiShop</div>
+<header class="header">
+  <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+  <a class="brand" href="#home"><img src="assets/yasmi-logo.jpg" alt="YasmiShop"><span>Yasmi<span class="brand-light">Shop</span></span></a>
+  <nav class="nav">
+    <a href="#home">Главная</a><a href="#catalog">Каталог</a><a href="#about">О нас</a><a href="#stores">Магазины</a><a href="#contacts">Контакты</a>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="searchToggle" aria-label="Поиск">⌕</button>
+    <button class="icon-btn" id="favToggle" aria-label="Избранное">♡ <small id="favCount">0</small></button>
+    <button class="icon-btn cart-button" id="cartToggle" aria-label="Корзина">♧ <small id="cartCount">0</small></button>
+  </div>
+</header>
+<div class="searchbar" id="searchbar"><input id="searchInput" placeholder="Найти любимую вещь..."><button id="searchGo">Искать</button></div>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">YASMISHOP · МАГАЗИН ВДОХНОВЕНИЯ</p>
+    <h1>Красота —<br><em>в деталях.</em></h1>
+    <p class="hero-text">Всё, что делает каждый день немного приятнее: стильная одежда, любимая косметика, аксессуары и уютные мелочи для дома.</p>
+    <div class="hero-buttons"><a class="button button-dark" href="#catalog">Перейти в каталог <span>↗</span></a><a class="text-link" href="#about">О YasmiShop <span>→</span></a></div>
+    <div class="hero-note"><span class="sparkle">✳</span><span>Находки для себя<br>и подарки близким</span></div>
+  </div>
+  <div class="hero-art">
+    <div class="hero-photo"></div><div class="round-stamp">YOUR<br>DAILY<br>BEAUTY <b>✦</b></div>
+    <div class="hero-caption">Выбирай то, что<br>радует именно тебя.</div>
+  </div>
+</section>
+<section class="benefits">
+  <div><b>♡</b><span><strong>Выбор на каждый день</strong><small>От базовых вещей до приятных мелочей</small></span></div>
+  <div><b>✧</b><span><strong>Любимые категории</strong><small>Всё в одном месте</small></span></div>
+  <div><b>⌖</b><span><strong>Магазины рядом</strong><small>Загляни к нам лично</small></span></div>
+</section>
+<section class="section categories-section" id="catalog">
+ <div class="section-head"><div><p class="eyebrow">НАЙДИ СВОЁ</p><h2>Мир YasmiShop</h2></div><p>Собрали самое интересное<br>для твоего настроения.</p></div>
+ <div class="category-grid">
+  <a class="category-card cat-fashion" href="#products" data-category="Одежда"><div><small>01 / STYLE</small><h3>Одежда</h3><span>Смотреть коллекцию ↗</span></div></a>
+  <a class="category-card cat-beauty" href="#products" data-category="Косметика"><div><small>02 / BEAUTY</small><h3>Косметика</h3><span>Смотреть коллекцию ↗</span></div></a>
+  <a class="category-card cat-accessories" href="#products" data-category="Аксессуары"><div><small>03 / DETAILS</small><h3>Аксессуары</h3><span>Смотреть коллекцию ↗</span></div></a>
+  <a class="category-card cat-home" href="#products" data-category="Для дома"><div><small>04 / HOME</small><h3>Для дома</h3><span>Смотреть коллекцию ↗</span></div></a>
+ </div>
+</section>
+<section class="section products-section" id="products">
+ <div class="section-head"><div><p class="eyebrow">ВЫБРАНО С ЛЮБОВЬЮ</p><h2>Популярные находки</h2></div><a class="text-link" href="#catalog">Весь каталог ↗</a></div>
+ <div class="filters"><button class="filter active" data-filter="Все">Все товары</button><button class="filter" data-filter="Одежда">Одежда</button><button class="filter" data-filter="Косметика">Косметика</button><button class="filter" data-filter="Аксессуары">Аксессуары</button><button class="filter" data-filter="Для дома">Для дома</button></div>
+ <div class="product-grid" id="productGrid">
+  <article class="product" data-category="Одежда" data-name="Базовая юбка">
+   <div class="product-image"><img src="../yasmi-shop/assets/img_7.jpg" alt="Базовая юбка"><button class="heart" aria-label="В избранное">♡</button><span class="tag">ХИТ</span></div><div class="product-info"><div><small>ОДЕЖДА</small><h3>Базовая юбка</h3></div><b>2 490 ₽</b></div><button class="add-cart">В корзину <span>＋</span></button>
+   <div class="product-image"><img src="../yasmi-shop/assets/img_3.jpg" alt="Платье"><button class="heart" aria-label="В избранное">♡</button></div><div class="product-info"><div><small>ОДЕЖДА</small><h3>Платье</h3></div><b>2 490 ₽</b></div><button class="add-cart">В корзину <span>＋</span></button>
+  </article>
+  <article class="product" data-category="Косметика" data-name="Набор ухода">
+   <div class="product-image"><img src="../yasmi-shop/assets/img_9.jpg" alt="Набор ухода"><button class="heart" aria-label="В избранное">♡</button><span class="tag tag-new">NEW</span></div><div class="product-info"><div><small>КОСМЕТИКА</small><h3>Набор ухода</h3></div><b>1 890 ₽</b></div><button class="add-cart">В корзину <span>＋</span></button>
+  </article>
+  <article class="product" data-category="Аксессуары" data-name="Сумка на каждый день">
+   <div class="product-image"><img src="../yasmi-shop/assets/img_5.jpg" alt="Сумка"><button class="heart" aria-label="В избранное">♡</button></div><div class="product-info"><div><small>АКСЕССУАРЫ</small><h3>Сумка на каждый день</h3></div><b>3 290 ₽</b></div><button class="add-cart">В корзину <span>＋</span></button>
+  </article>
+  <article class="product" data-category="Для дома" data-name="Ароматическая свеча">
+   <div class="product-image"><img src="../yasmi-shop/assets/img_11.jpg" alt="Свеча"><button class="heart" aria-label="В избранное">♡</button></div><div class="product-info"><div><small>ДЛЯ ДОМА</small><h3>Ароматическая свеча</h3></div><b>790 ₽</b></div><button class="add-cart">В корзину <span>＋</span></button>
+  </article>
+ </div>
+ <p class="demo-note">Постоянным клиентам YasmiShop скидка 10%</p>
+</section>
+<section class="about" id="about"><div class="about-image"></div><div class="about-copy"><p class="eyebrow">ПРИЯТНО ПОЗНАКОМИТЬСЯ</p><h2>YasmiShop —<br><em>место маленьких радостей</em></h2><p>Мы собрали в одном пространстве вещи, которые помогают выразить себя, заботиться о себе и создавать уют вокруг. Здесь можно найти что-то нужное, красивое или просто то, что поднимет настроение.</p><a href="#stores" class="button button-outline">Найти наш магазин <span>↗</span></a><div class="about-sign">С теплом, команда YasmiShop <span>♡</span></div></div></section>
+<section class="section stores" id="stores">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">МЫ РЯДОМ</p>
+      <h2>Наши магазины</h2>
+    </div>
+    <p>Заглядывай в гости —<br>будем рады встрече!</p>
+  </div>
+  <div class="store-panel">
+    <div class="store-icon">⌖</div>
+    <div>
+      <h3>YasmiShop в твоём городе</h3>
+      <p>РФ, г. Москва, проспект Ленина, ул. Крымская, д 777</p>
+    </div>
+    <a class="text-link" href="#contacts">Уточнить адрес ↗</a>
+  </div>
+  <div class="store-panel">
+    <div class="store-icon">⌖</div>
+    <div>
+      <h3>YasmiShop в твоём городе</h3>
+      <p>РИ, г. Магас, ул Б.Гагиева, д 777</p>
+    </div>
+    <a class="text-link" href="#contacts">Уточнить адрес ↗</a>
+  </div>
+  <div class="store-panel">
+    <div class="store-icon">⌖</div>
+    <div>
+      <h3>YasmiShop в твоём городе</h3>
+      <p>ЧР, г. Грозный, проспект Путина, ул. Костоева, д 777</p>
+    </div>
+    <a class="text-link" href="#contacts">Уточнить адрес ↗</a>
+  </div>
+</section>
+<section class="contact" id="contacts"><div><p class="eyebrow">ОСТАЛИСЬ ВОПРОСЫ?</p><h2>Давай будем<br><em>на связи.</em></h2><p>Напиши нам — поможем с выбором, расскажем о наличии товаров и подскажем адрес ближайшего магазина.</p><a class="contact-email" href="mailto:hello@yasmishop.ru">hello@yasmishop.ru ↗</a></div><form id="contactForm"><label>Твоё имя<input required placeholder="Как к тебе обращаться?"></label><label>Телефон или e-mail<input required placeholder="+7 900 000-00-00"></label><label>Сообщение<textarea rows="3" placeholder="Чем можем помочь?"></textarea></label><button class="button button-dark" type="submit">Отправить сообщение <span>↗</span></button><small>Нажимая кнопку, ты соглашаешься на обработку персональных данных.</small></form></section>
+</main>
+<footer><a class="footer-brand" href="#home">YasmiShop <span>♡</span></a><p>Красивые находки для твоего дня.</p><div><a href="#catalog">Каталог</a><a href="#stores">Магазины</a><a href="#contacts">Контакты</a></div><small>© 2026 YasmiShop. Все права защищены.</small></footer>
+<div class="toast" id="toast"></div>
+<aside class="drawer" id="drawer"><div class="drawer-head"><h3 id="drawerTitle">Корзина</h3><button id="closeDrawer">×</button></div><div id="drawerBody" class="drawer-body">Пока здесь пусто ♡</div><div class="drawer-foot" id="drawerFoot"></div></aside><div class="overlay" id="overlay"></div>
+<script src="script.js"></script>
+</body></html>
